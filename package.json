@@ -1,0 +1,50 @@
+{
+  "name": "rean-computer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rean Computer digital product catalog (static Nuxt site).",
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": "^24.15.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.15.0",
+      "onFail": "download"
+    }
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "generate": "nuxt generate",
+    "preview": "node tests/e2e/serve.mjs",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "test:e2e:build": "node tests/e2e/build.mjs"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.13.1",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/simple-icons": "^1.2.106",
+    "@nuxt/eslint": "^1.17.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  }
+}

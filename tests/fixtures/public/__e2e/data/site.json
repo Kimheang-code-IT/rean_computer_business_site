@@ -1,0 +1,34 @@
+{
+  "name": "Rean Computer",
+  "nameKm": "រៀនកុំព្យូទ័រ",
+  "slogan": {
+    "km": "រៀនថ្ងៃនេះ ដឹកនាំថ្ងៃស្អែក",
+    "en": "Learn Today, Lead Tomorrow"
+  },
+  "description": {
+    "km": "ធនធានអប់រំ និងដំណោះស្រាយជំនួញឌីជីថល។",
+    "en": "Educational resources and digital business solutions."
+  },
+  "domain": "https://rean-computer.smemini.online",
+  "region": "Cambodia",
+  "logo": "/images/brand/logo.webp",
+  "favicon": "/images/brand/logo.webp",
+  "currency": "USD",
+  "socials": {
+    "facebook": "https://www.facebook.com/ReanComputerKH09",
+    "telegram": "https://t.me/e2e_test_account",
+    "tiktok": "https://www.tiktok.com/@e2e_test_account",
+    "youtube": "javascript:alert(1)"
+  },
+  "seo": {
+    "title": {
+      "km": "រៀនកុំព្យូទ័រ | ផលិតផលឌីជីថល",
+      "en": "Rean Computer | Digital Products"
+    },
+    "description": {
+      "km": "ស្វែងរកសៀវភៅអប់រំ វគ្គសិក្សាវីដេអូ គំរូ Excel គំរូ Google Sheets និងប្រព័ន្ធកម្មវិធីវិជ្ជាជីវៈ។",
+      "en": "Discover educational books, video courses, Excel templates, Google Sheets templates, and professional software systems."
+    },
+    "image": "/images/brand/og-image.webp"
+  }
+}

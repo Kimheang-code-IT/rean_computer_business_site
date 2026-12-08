@@ -1,0 +1,103 @@
+[
+  {
+    "id": "E2E-001",
+    "slug": "stock-management-excel",
+    "categoryId": "excel",
+    "name": {
+      "km": "ប្រព័ន្ធគ្រប់គ្រងស្តុក",
+      "en": "Stock Management System"
+    },
+    "description": {
+      "km": "គ្រប់គ្រងស្តុកទំនិញ និងចលនាទំនិញ។",
+      "en": "Manage inventory and stock movements."
+    },
+    "details": {
+      "km": "ប្រព័ន្ធគ្រប់គ្រងស្តុកដែលផ្អែកលើ Microsoft Excel។",
+      "en": "An Excel-based inventory management system."
+    },
+    "image": "/images/brand/og-image.webp",
+    "gallery": ["/images/placeholder.webp", "/images/brand/logo.webp"],
+    "price": 15,
+    "originalPrice": 25,
+    "currency": "USD",
+    "platform": "Microsoft Excel",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "គ្រប់គ្រងផលិតផល", "en": "Product management" },
+      { "km": "ស្តុកចូល និងស្តុកចេញ", "en": "Stock in and stock out" },
+      { "km": "របាយការណ៍ស្តុក", "en": "Inventory reports" },
+      { "km": "គណនាស្វ័យប្រវត្តិ", "en": "Automatic calculations" }
+    ],
+    "demoUrl": "https://example.com/demo",
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 2
+  },
+  {
+    "id": "E2E-002",
+    "slug": "excel-book-khmer",
+    "categoryId": "book",
+    "name": {
+      "km": "សៀវភៅរៀន Microsoft Excel ជាភាសាខ្មែរ",
+      "en": "Microsoft Excel Book in Khmer"
+    },
+    "description": {
+      "km": "សៀវភៅណែនាំជាភាសាខ្មែរ សម្រាប់រៀន Microsoft Excel ពីដំបូង។",
+      "en": "A Khmer-language introduction to Microsoft Excel for beginners."
+    },
+    "image": "/images/books/does-not-exist.webp",
+    "price": 0,
+    "originalPrice": null,
+    "status": "available",
+    "active": true,
+    "order": 1
+  },
+  {
+    "id": "E2E-003",
+    "slug": "video-course",
+    "categoryId": "course",
+    "name": {
+      "km": "វគ្គសិក្សាវីដេអូគណនេយ្យ",
+      "en": "Accounting Video Course"
+    },
+    "description": {
+      "km": "មេរៀនវីដេអូជំហានម្តងម្នាក់។",
+      "en": "Step-by-step video lessons."
+    },
+    "image": null,
+    "price": null,
+    "originalPrice": 30,
+    "contactUrl": "https://t.me/+e2eInviteLink",
+    "videoUrl": "https://www.youtube.com/watch?v=e2e",
+    "status": "coming-soon",
+    "active": true,
+    "order": 3
+  },
+  {
+    "id": "E2E-004",
+    "slug": "sheets-budget",
+    "categoryId": "google-sheets",
+    "name": {
+      "km": "កម្មវិធីផែនការថវិកាប្រចាំខែ",
+      "en": "Monthly Budget Planner"
+    },
+    "description": {
+      "km": "តាមដានចំណូល និងចំណាយ។",
+      "en": "Track income and expenses."
+    },
+    "price": 9.5,
+    "originalPrice": 9.5,
+    "demoUrl": "javascript:alert(1)",
+    "status": "unavailable",
+    "active": true,
+    "order": 4
+  },
+  { "id": "E2E-HIDDEN-INACTIVE", "slug": "inactive", "categoryId": "excel", "name": { "en": "Inactive Product" }, "price": 5, "status": "available", "active": false, "order": 0 },
+  { "id": "E2E-HIDDEN-NEGATIVE", "slug": "negative", "categoryId": "excel", "name": { "en": "Negative Price Product" }, "price": -5, "status": "available", "active": true, "order": 0 },
+  { "id": "E2E-HIDDEN-CATEGORY", "slug": "inactive-category", "categoryId": "system", "name": { "en": "Product In Inactive Category" }, "price": 5, "status": "available", "active": true, "order": 0 },
+  { "id": "E2E-001", "slug": "duplicate-id", "categoryId": "excel", "name": { "en": "Duplicate ID Product" }, "price": 5, "status": "available", "active": true, "order": 0 },
+  { "id": "E2E-HIDDEN-STATUS", "slug": "bad-status", "categoryId": "excel", "name": { "en": "Bad Status Product" }, "price": 5, "status": "sold-out", "active": true, "order": 0 },
+  { "id": "E2E-HIDDEN-UNKNOWN", "slug": "unknown-category", "categoryId": "nope", "name": { "en": "Unknown Category Product" }, "price": 5, "status": "available", "active": true, "order": 0 }
+]

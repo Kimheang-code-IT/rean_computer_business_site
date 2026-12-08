@@ -1,0 +1,201 @@
+[
+  {
+    "id": "PRD-001",
+    "slug": "excel-beginner-book",
+    "categoryId": "book",
+    "name": {
+      "km": "សៀវភៅរៀន Microsoft Excel ពីដំបូងដល់កម្រិតខ្ពស់",
+      "en": "Microsoft Excel Book: Beginner to Advanced"
+    },
+    "description": {
+      "km": "សៀវភៅណែនាំជាភាសាខ្មែរ សម្រាប់អ្នកចាប់ផ្តើមដំបូងរហូតដល់កម្រិតខ្ពស់។",
+      "en": "A Khmer-language guide that takes you from your first steps to advanced Excel."
+    },
+    "details": {
+      "km": "សៀវភៅរៀន Microsoft Excel ជាភាសាខ្មែរ ចាប់ពីមូលដ្ឋានគ្រឹះដល់កម្រិតខ្ពស់។",
+      "en": "A Khmer-language Microsoft Excel textbook covering beginner to advanced topics."
+    },
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": 0,
+    "originalPrice": null,
+    "currency": "USD",
+    "platform": "PDF",
+    "languages": ["Khmer"],
+    "features": [
+      { "km": "មូលដ្ឋានគ្រឹះនៃ Excel", "en": "Excel basics" },
+      { "km": "រូបមន្ត និងមុខងារសំខាន់ៗ", "en": "Key formulas and functions" },
+      { "km": "របាយការណ៍ទិន្នន័យ", "en": "Data reporting" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 1
+  },
+  {
+    "id": "PRD-002",
+    "slug": "accounting-video-course",
+    "categoryId": "course",
+    "name": {
+      "km": "វគ្គសិក្សាវីដេអូគណនេយ្យ",
+      "en": "Accounting Video Course"
+    },
+    "description": {
+      "km": "មេរៀនវីដេអូជំហានម្តងម្នាក់ សម្រាប់ការរៀនគណនេយ្យ។",
+      "en": "Step-by-step video lessons for learning accounting."
+    },
+    "details": null,
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": 25,
+    "originalPrice": 35,
+    "currency": "USD",
+    "platform": "Online",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "មេរៀនវីដេអូជាភាសាខ្មែរ", "en": "Khmer-language video lessons" },
+      { "km": "លំហាត់អនុវត្តជាមួយក្រដាសការងារ", "en": "Practice worksheets" },
+      { "km": "រៀនតាមពេលវេលាខ្លួនឯង", "en": "Learn at your own pace" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 2
+  },
+  {
+    "id": "PRD-003",
+    "slug": "stock-management-excel",
+    "categoryId": "excel",
+    "name": {
+      "km": "ប្រព័ន្ធគ្រប់គ្រងស្តុក",
+      "en": "Stock Management System"
+    },
+    "description": {
+      "km": "គ្រប់គ្រងស្តុកទំនិញ និងចលនាទំនិញ។",
+      "en": "Manage inventory and stock movements."
+    },
+    "details": {
+      "km": "ប្រព័ន្ធគ្រប់គ្រងស្តុកដែលផ្អែកលើ Microsoft Excel។",
+      "en": "An Excel-based inventory management system."
+    },
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": 15,
+    "originalPrice": 25,
+    "currency": "USD",
+    "platform": "Microsoft Excel",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "គ្រប់គ្រងផលិតផល", "en": "Product management" },
+      { "km": "ស្តុកចូល និងស្តុកចេញ", "en": "Stock in and stock out" },
+      { "km": "របាយការណ៍ស្តុក", "en": "Inventory reports" },
+      { "km": "គណនាស្វ័យប្រវត្តិ", "en": "Automatic calculations" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 3
+  },
+  {
+    "id": "PRD-004",
+    "slug": "invoice-generator-excel",
+    "categoryId": "excel",
+    "name": {
+      "km": "ប្រព័ន្ធបង្កើតវិក្កយបត្រ",
+      "en": "Invoice Generator"
+    },
+    "description": {
+      "km": "បង្កើតវិក្កយបត្រវិជ្ជាជីវៈស្វ័យប្រវត្តិ។",
+      "en": "Create professional invoices automatically."
+    },
+    "details": null,
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": 8,
+    "originalPrice": null,
+    "currency": "USD",
+    "platform": "Microsoft Excel",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "លេខវិក្កយបត្រស្វ័យប្រវត្តិ", "en": "Auto-numbered invoices" },
+      { "km": "ជាងពន្ធ និងបញ្ចុះតម្លៃ", "en": "Tax and discount support" },
+      { "km": "ទម្រង់បោះពុម្ពបាន", "en": "Printable layout" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 4
+  },
+  {
+    "id": "PRD-005",
+    "slug": "monthly-budget-planner",
+    "categoryId": "google-sheets",
+    "name": {
+      "km": "កម្មវិធីផែនការថវិកាប្រចាំខែ",
+      "en": "Monthly Budget Planner"
+    },
+    "description": {
+      "km": "តាមដានចំណូល និងចំណាយប្រចាំខែ។",
+      "en": "Track income and expenses month by month."
+    },
+    "details": null,
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": 9.5,
+    "originalPrice": null,
+    "currency": "USD",
+    "platform": "Google Sheets",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "តាមដានចំណូល និងចំណាយ", "en": "Income and expense tracking" },
+      { "km": "សេចក្តីសង្ខេបប្រចាំខែ", "en": "Monthly summaries" },
+      { "km": "ក្រាហ្វិក", "en": "Charts" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "available",
+    "active": true,
+    "order": 5
+  },
+  {
+    "id": "PRD-006",
+    "slug": "pos-system",
+    "categoryId": "system",
+    "name": {
+      "km": "ប្រព័ន្ធទិញ-លក់ (POS)",
+      "en": "Point of Sale (POS) System"
+    },
+    "description": {
+      "km": "ប្រព័ន្ធលក់ និងស្តុកពេញលេញ សម្រាប់ហាងតូចៗ។",
+      "en": "A complete sales and stock system for small shops."
+    },
+    "details": null,
+    "image": "/images/brand/og-image.webp",
+    "gallery": [],
+    "price": null,
+    "originalPrice": null,
+    "currency": "USD",
+    "platform": "Web",
+    "languages": ["Khmer", "English"],
+    "features": [
+      { "km": "ការលក់ និងបង្កាន់ដៃ", "en": "Sales and receipts" },
+      { "km": "ការគ្រប់គ្រងស្តុក", "en": "Stock control" },
+      { "km": "របាយការណ៍ប្រចាំថ្ងៃ", "en": "Daily reports" }
+    ],
+    "demoUrl": null,
+    "videoUrl": null,
+    "contactUrl": null,
+    "status": "coming-soon",
+    "active": true,
+    "order": 6
+  }
+]

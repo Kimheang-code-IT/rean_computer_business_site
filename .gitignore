@@ -1,0 +1,35 @@
+# Nuxt build output
+.output
+.output-e2e
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Tests
+playwright-report
+test-results
+blob-report
+coverage
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.vercel
+
+# Local env files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Local Claude/editor settings
+.claude/

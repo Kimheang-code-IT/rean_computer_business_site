@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  /* Inter for Latin text, Noto Sans Khmer for Khmer glyphs. */
+  --font-sans: "Inter", "Noto Sans Khmer", ui-sans-serif, system-ui, sans-serif;
+  --color-telegram: #229ed9;
+  --color-telegram-hover: #1c8bc0;
+}
+
+:root {
+  /* rounded-md look: Nuxt UI scales rounded-md to calc(--ui-radius * 1.5) = 0.375rem. */
+  --ui-radius: 0.25rem;
+  --ui-header-height: --spacing(14);
+}
+
+/* Compact scrollbars for every scroll area (filter row, modal body, page). */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, currentColor 25%, transparent) transparent;
+}
+
+html {
+  /* Never allow sideways page scrolling on small screens. */
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Khmer script gets its own font plus extra line height for vowels and subscripts. */
+:lang(km),
+.font-khmer {
+  font-family: "Noto Sans Khmer", var(--font-sans);
+  line-height: 1.8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

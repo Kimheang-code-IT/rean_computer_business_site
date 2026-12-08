@@ -1,0 +1,9 @@
+[
+  { "id": "book", "name": { "km": "សៀវភៅ", "en": "Books" }, "icon": "i-lucide-book-open", "order": 1, "active": true },
+  { "id": "course", "name": { "km": "វគ្គសិក្សា", "en": "Courses" }, "icon": "i-lucide-play-circle", "order": 2, "active": true },
+  { "id": "excel", "name": { "km": "គំរូ Excel", "en": "Excel Templates" }, "icon": "i-lucide-file-spreadsheet", "order": 3, "active": true },
+  { "id": "google-sheets", "name": { "km": "គំរូ Google Sheets", "en": "Google Sheets Templates" }, "icon": "i-lucide-table", "order": 4, "active": true },
+  { "id": "system", "name": { "km": "ប្រព័ន្ធ", "en": "Systems" }, "icon": "i-lucide-monitor", "order": 5, "active": false },
+  { "id": "empty", "name": { "en": "Empty Category" }, "icon": null, "order": 6, "active": true },
+  { "id": "book", "name": { "en": "Duplicate Books" }, "icon": null, "order": 7, "active": true }
+]
