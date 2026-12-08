@@ -20,17 +20,50 @@ test.describe('SEO and document', () => {
     expect(html).toContain('<meta property="og:image" content="https://rean-computer.smemini.online/images/brand/og-image.webp">')
     expect(html).toContain('name="description" content="ស្វែងរកសៀវភៅអប់រំ')
     expect(html).toContain('"@type":"Organization"')
-    // Product content is crawlable without JavaScript, in the Khmer default language.
+    expect(html).toContain('"@type":"WebSite"')
+    expect(html).toContain('"@type":"ItemList"')
+    // Product structured data: Book / Course / SoftwareApplication with offers.
+    expect(html).toContain('"@type":"Book"')
+    expect(html).toContain('"@type":"Course"')
+    expect(html).toContain('"@type":"SoftwareApplication"')
+    expect(html).toContain('"@type":"Offer"')
+    // Crawlable product content in prerendered HTML (no reliance on client-side dialogs).
     expect(html).toContain('ប្រព័ន្ធគ្រប់គ្រងស្តុក')
+    expect(html).toContain('$15')
     expect(html).not.toContain('Negative Price Product')
+    // The production page must be indexable (no accidental noindex).
+    expect(html).not.toContain('noindex')
   })
 
-  test('robots.txt, sitemap.xml and data files are served', async ({ request }) => {
-    expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://rean-computer.smemini.online/sitemap.xml')
+  test('robots.txt, sitemap.xml, llms.txt and data files are served', async ({ request }) => {
+    const robots = await (await request.get('/robots.txt')).text()
+    expect(robots).toContain('Sitemap: https://rean-computer.smemini.online/sitemap.xml')
+    // Search + AI search crawlers are allowed; training crawlers are blocked separately.
+    expect(robots).toMatch(/User-agent: Googlebot[\s\S]*?User-agent: Bingbot[\s\S]*?Allow: \//)
+    expect(robots).toMatch(/User-agent: OAI-SearchBot[\s\S]*?Allow: \//)
+    expect(robots).toMatch(/User-agent: PerplexityBot[\s\S]*?Allow: \//)
+    expect(robots).toMatch(/User-agent: GPTBot[\s\S]*?Disallow: \//)
+    expect(robots).toMatch(/User-agent: Google-Extended[\s\S]*?Disallow: \//)
+
     expect(await (await request.get('/sitemap.xml')).text()).toContain('<loc>https://rean-computer.smemini.online/</loc>')
     const site = await request.get('/data/site.json')
     expect(site.ok()).toBe(true)
     expect((await site.json()).name).toBe('Rean Computer')
+  })
+
+  test('llms.txt lists the real products', async ({ request }) => {
+    const response = await request.get('/llms.txt')
+    expect(response.ok()).toBe(true)
+    const text = (await response.text()).replaceAll('\r\n', '\n')
+    expect(text).toContain('# រៀនកុំព្យូទ័រ (Rean Computer)')
+    expect(text).toContain('## Products')
+    expect(text).toContain('ប្រព័ន្ធគ្រប់គ្រងស្តុក / Stock Management System')
+    expect(text).toContain('Price: $15 USD')
+    expect(text).toContain('https://rean-computer.smemini.online/#stock-management-excel')
+    expect(text).toContain('## Contact')
+    expect(text).toContain('Telegram: https://t.me/e2e_test_account')
+    // Invalid fixture data (negative price product) must not appear.
+    expect(text).not.toContain('Negative Price Product')
   })
 })
 

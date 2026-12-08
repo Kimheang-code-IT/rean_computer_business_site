@@ -1,3 +1,28 @@
+# robots.txt — https://rean-computer.smemini.online
+# Search crawlers (Google Search incl. AI Overviews; Bing index used by Microsoft Copilot)
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+# AI search / assistant crawlers (ChatGPT Search, Perplexity, Claude, Apple Siri/Spotlight)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-User
+User-agent: Claude-Search
+User-agent: Applebot
+Allow: /
+
+# AI model-training crawlers are intentionally blocked (business policy, see README).
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+Disallow: /
+
 User-agent: *
 Allow: /
 

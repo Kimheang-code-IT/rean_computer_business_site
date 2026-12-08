@@ -3,8 +3,8 @@ import type { Product } from '~/types/catalog'
 
 const config = useRuntimeConfig()
 // Wait for the shared catalog request so the prerendered HTML contains the products.
-await useCatalogData()
-const { site, socialLinks } = useSite()
+const { data: catalog } = await useCatalogData()
+const { site } = useSite()
 const { t, locale } = useI18n()
 const {
   loading,
@@ -59,22 +59,30 @@ useHead({
     { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
     { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
   ],
+  meta: [
+    // Optional site-verification tags, provided via environment variables only.
+    ...(config.public.bingSiteVerification
+      ? [{ name: 'msvalidate.01', content: config.public.bingSiteVerification }]
+      : []),
+    ...(config.public.googleSiteVerification
+      ? [{ name: 'google-site-verification', content: config.public.googleSiteVerification }]
+      : []),
+  ],
   script: [
     {
       type: 'application/ld+json',
-      // Only facts from site.json — no ratings, reviews or invented data.
-      innerHTML: () => site.value
+      // Structured data from site.json / categories.json / products.json — no invented facts.
+      innerHTML: () => (catalog.value
         ? JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'Organization',
-            'name': brandName.value,
-            ...(site.value.name ? { alternateName: site.value.name } : {}),
-            'url': canonical,
-            ...(site.value.logo ? { logo: absoluteUrl(siteUrl, site.value.logo) } : {}),
-            ...(seoDescription.value ? { description: seoDescription.value } : {}),
-            ...(socialLinks.value.length ? { sameAs: socialLinks.value.map(link => link.url) } : {}),
+            '@graph': buildCatalogGraph({
+              site: catalog.value.site,
+              categories: catalog.value.categories,
+              products: catalog.value.products,
+              siteUrl,
+            }),
           }).replace(/</g, '\\u003c')
-        : '',
+        : ''),
     },
   ],
 })

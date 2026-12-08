@@ -69,6 +69,9 @@ export default defineNuxtConfig({
       siteUrl,
       dataPath: isE2E ? '/__e2e/data' : '/data',
       indexable,
+      // Optional site-verification codes (meta tags). Set them in Vercel env vars.
+      bingSiteVerification: process.env.NUXT_PUBLIC_BING_VERIFICATION ?? '',
+      googleSiteVerification: process.env.NUXT_PUBLIC_GOOGLE_VERIFICATION ?? '',
     },
   },
 
@@ -82,7 +85,7 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'static',
     prerender: {
-      routes: ['/'],
+      routes: ['/', '/llms.txt'],
       crawlLinks: false,
       failOnError: true,
     },

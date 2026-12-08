@@ -372,6 +372,7 @@ project and must keep its own configuration.
 
 ## Security
 
+
 - Static output only — no server, API keys or secrets.
 - All URLs from JSON are validated (only `https:`/`http:` external links, only local `/images/` paths);
   `javascript:` and other protocols are rejected. External links use `rel="noopener noreferrer"`.
@@ -379,6 +380,46 @@ project and must keep its own configuration.
 - Headers in `vercel.json`: Content-Security-Policy, HSTS, `X-Content-Type-Options`,
   `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`.
 - No tracking or third-party scripts.
+
+## SEO, GEO and AI search
+
+The site is fully prerendered: every product name, description, feature list, price and status is
+in the initial HTML, so crawlers and AI assistants never need JavaScript.
+
+**Robots policy** (`public/robots.txt`, kept in two separate groups):
+
+- Allowed: search crawlers (`Googlebot`, `Bingbot`) and AI search/assistant crawlers
+  (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Perplexity-User`, `Claude-User`,
+  `Claude-Search`, `Applebot`).
+- Blocked on purpose: model-training crawlers (`GPTBot`, `Google-Extended`, `ClaudeBot`, `CCBot`,
+  `Applebot-Extended`, `Bytespider`). This is a business policy — remove a block to change it.
+
+**Structured data** — generated at build time from the JSON files (`app/utils/seo.ts`) as a
+schema.org `@graph` in the prerendered HTML: `Organization` (Khmer brand + English alternateName,
+logo, social links), `WebSite`, `ItemList`, and one node per product mapped by category:
+`Book`, `Course` or `SoftwareApplication`, with `Offer` (price, currency, `InStock`/`PreOrder`/
+`OutOfStock`) only when a price exists, features as `additionalProperty`, `inLanguage` from the
+product's own language list, and `VideoObject` only when a video URL is configured. No ratings,
+reviews or statistics are invented.
+
+**llms.txt** — generated at build time from the real catalog (`server/routes/llms.txt.get.ts`,
+prerendered to `/llms.txt`). It is informational only; there is no guarantee AI systems read it.
+
+**Verification & IndexNow**
+
+- Optional verification meta tags via env vars (never committed):
+  `NUXT_PUBLIC_GOOGLE_VERIFICATION` and `NUXT_PUBLIC_BING_VERIFICATION` (`msvalidate.01`).
+  HTML-file verifications can also be dropped into `public/`.
+- Optional IndexNow (Bing/Yandex) submission after real content changes:
+  1. `INDEXNOW_KEY=<hex key> pnpm indexnow --write` → writes `public/<KEY>.txt`; commit and deploy.
+  2. After the changed content is live: `INDEXNOW_KEY=<key> pnpm indexnow`.
+  Do not submit repeatedly without content changes (protocol etiquette).
+
+**Preview deployments** are `noindex` (meta robots from `VERCEL_ENV` + Vercel's own
+`X-Robots-Tag` header), so they never enter search indexes.
+
+**Caveat**: submitting to Google/Bing or appearing in ChatGPT/Perplexity/Gemini/Copilot answers is
+never guaranteed — these systems decide independently what to crawl and cite.
 
 ## Known limitations
 
